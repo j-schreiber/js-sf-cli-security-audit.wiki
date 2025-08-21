@@ -14,7 +14,7 @@ The tool is designed with configurability, auditability, repeatability and trans
 
 The audit engine is modularized and config-driven. For each module, we define policies that are executed in an audit run. If a policy does not exist or is disabled, it is not executed.
 
-- Profiles and Permission Sets
+- [Profiles and Permission Sets](https://github.com/j-schreiber/js-sf-cli-security-audit/wiki/Profile-and-Permissions-Module)
 - (Assigned) User Permissions
 - Connected Apps (and Usage)
 - User Logins
@@ -27,6 +27,8 @@ Classify your permission sets and profiles against one of the fixed presets: **D
 A simple example: `CustomizeApplication` is a **Critical** permission, that is only allowed with the Developer preset (this is fixed). Based on your requirements, you can configure that no profile has a preset _higher_ than Admin (not allowing permissions that are classified as critical).
 
 If you run the audit, and a profile has `CustomizeApplication`, the audit reports an violation.
+
+Read more [here](https://github.com/j-schreiber/js-sf-cli-security-audit/wiki/Profile-and-Permissions-Module).
 
 ### (Assigned) User Permissions
 
