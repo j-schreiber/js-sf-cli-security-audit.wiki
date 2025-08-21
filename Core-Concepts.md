@@ -9,10 +9,11 @@ The tool is designed with configurability, auditability, repeatability and trans
 3. Run with the Salesforce CLI: A simple command interface (with all complexity in policy configs) to automate your audits.
 4. Automate your audits and create standardized reports for your (C)ISO-Office.
 5. Use allow-list to explicitly document acceptable policy exceptions.
+6. Extendability by design: Decide which existing rules to run or implement your own rules and include them in the audit.
 
 ## Policies
 
-The audit engine is modularized and config-driven. For each module, we define policies that are executed in an audit run. If a policy does not exist or is disabled, it is not executed.
+The audit engine is modularized and config-driven. Each module, defines policies that are executed in an audit run. If a policy does not exist or is disabled, it is not executed. Each policy has a predefined set of rules that can be executed.
 
 - [Profiles and Permission Sets](https://github.com/j-schreiber/js-sf-cli-security-audit/wiki/Profile-and-Permissions-Module)
 - (Assigned) User Permissions
