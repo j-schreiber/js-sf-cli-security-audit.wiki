@@ -21,3 +21,16 @@ The audit engine is modularized and config-driven. Each module, defines policies
 - User Logins
 - Global Object Sharing Settings
 
+## Allow-Listing
+
+The fundamental assumption is, that there are acceptable violations - as long as they are documented and explained. The idea is not not apply the loosest policies possible to not have violations. Instead, you configure reasonable policies and then proceed to explain in your allow-list, why your CTO requires Developer Permissions ;).
+
+Read more in [[Allow-Listing Violations]].
+
+## Automation First
+
+We try to encapsulate all complexity in the respective policy configurations (which are tracked in source code). As a byproduct, the command signatures are very simple and have very little room for customization. The plugin implements three commands
+
+- [[Run Audit]]: Use existing policy files to run an audit on a target org and produce a report.
+- [[Initialise New Audit]]: Initialise fresh policy files with sane defaults from a target org.
+- [[Review Audit]]: Compare existing policy files with a target org. Useful if you enabled features or deployed more permission sets.
