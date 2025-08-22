@@ -17,11 +17,11 @@ Read more about how [standard and custom permissions are classified](https://git
 
 Some rules only apply to profiles, others apply to both sub modules.
 
-### NoUnallowedPermsInProfileOrPermSet
+### `NoUnallowedPermsInProfileOrPermSet`
 
 Rule applies to Profiles and Permission Sets. Enforces the allowed permissions: If an higher permission is found (e.g. "Critical" permission in an "Power User" permission set), an violation is created.
 
-### SingleAdminProfile
+### `SingleAdminProfile`
 
 Rule applies to Profiles. Checks all active users and compares their profiles against the configuration. Creates a violation, if more than one profile classified as "Admin" is in use.
 
