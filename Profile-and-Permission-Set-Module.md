@@ -1,12 +1,8 @@
 This module defines Profile and Permission Set policies and depends on User Permission and Custom Permission classifications to audit the actual permissions that are granted with existing profiles and permission sets.
 
-## Rules
+## Presets
 
-...
-
-## Configuration
-
-The configuration revolves around presets. You can choose from four available presets to define, which permissions are allowed in a certain permission set or profile. If an higher permission is found (e.g. "Critical" permission in an "Power User" permission set), an violation is created.
+The configuration revolves around presets. You can choose from four available presets to define, how rules evaluate the profile.
 
 | Name          | Definition                                  |
 | ------------- | ------------------------------------------- |
@@ -16,6 +12,22 @@ The configuration revolves around presets. You can choose from four available pr
 | Standard User | Only allows "Low" permissions.              |
 
 Read more about how [standard and custom permissions are classified](https://github.com/j-schreiber/js-sf-cli-security-audit/wiki/Permissions-Classification).
+
+## Rules
+
+Some rules only apply to profiles, others apply to both sub modules.
+
+### NoUnallowedPermsInProfileOrPermSet
+
+Rule applies to Profiles and Permission Sets. Enforces the allowed permissions: If an higher permission is found (e.g. "Critical" permission in an "Power User" permission set), an violation is created.
+
+### SingleAdminProfile
+
+Rule applies to Profiles. Checks all active users and compares their profiles against the configuration. Creates a violation, if more than one profile classified as "Admin" is in use.
+
+## Example Configurations
+
+See example configurations for profiles and permission sets. These files are automatically generated based on profiles & permission sets on your org, when you initialise a new audit.
 
 ### Profiles
 
