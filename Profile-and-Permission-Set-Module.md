@@ -15,7 +15,7 @@ The configuration revolves around presets. You can choose from four available pr
 | Power User    | Allows "Medium" permissions and lower.      |
 | Standard User | Only allows "Low" permissions.              |
 
-Read more about how [standard and custom permissions are classified](https://github.com/j-schreiber/js-sf-cli-security-audit/wiki/Standard-and-Custom-Permissions-Classification).
+Read more about how [standard and custom permissions are classified](https://github.com/j-schreiber/js-sf-cli-security-audit/wiki/Permissions-Classification).
 
 ### Profiles
 
