@@ -11,28 +11,13 @@ The tool is designed with configurability, auditability, repeatability and trans
 5. Use allow-list to explicitly document acceptable policy exceptions.
 6. Extendability by design: Decide which existing rules to run or implement your own rules and include them in the audit.
 
-## Policies
+## Policy Modules
 
 The audit engine is modularized and config-driven. Each module, defines policies that are executed in an audit run. If a policy does not exist or is disabled, it is not executed. Each policy has a predefined set of rules that can be executed.
 
 - [[Profile and Permission Set Module]]
-- (Assigned) User Permissions
+- [[User Permissions Module]]
 - Connected Apps (and Usage)
 - User Logins
 - Global Object Sharing Settings
 
-### Profiles and Permission Sets
-
-Classify your permission sets and profiles against one of the fixed presets: **Developer**, **Admin**, **Power User**, and **Standard User**. Based on a classification of all available `userPermission` and `customPermission`, the policy audits that none of your profiles and perm sets have a permission, that is not allowed in the preset.
-
-A simple example: `CustomizeApplication` is a **Critical** permission, that is only allowed with the Developer preset (this is fixed). Based on your requirements, you can configure that no profile has a preset _higher_ than Admin (not allowing permissions that are classified as critical).
-
-If you run the audit, and a profile has `CustomizeApplication`, the audit reports an violation.
-
-Read more [here](https://github.com/j-schreiber/js-sf-cli-security-audit/wiki/Profile-and-Permission-Set-Module).
-
-### (Assigned) User Permissions
-
-Similar to the audit for profiles and permission sets, this module compares the profile and the assigned permission sets of an user. Each user that is more privileged than the standard user is configured a priviledge level. Then, the audit compares if the user has a profile or permission set assigned, that is higher than their priviledge.
-
-Because permissions are already audited (and reported) on profile or permission set level, this module only checks against the configured preset of the perm set
