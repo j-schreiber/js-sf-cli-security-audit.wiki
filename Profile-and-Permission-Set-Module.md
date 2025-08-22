@@ -41,9 +41,9 @@ profiles:
     preset: Admin
     enforceIpRanges: true
   Standard:
-    preset: Standard
+    preset: Standard User
   My Standard User Profile:
-    preset: Standard
+    preset: Standard User
   Minimum Access - API Only:
     preset: Integration
     enforceIpRanges: true
@@ -66,9 +66,9 @@ rules:
 enabled: true
 permissionSets:
   My_Custom_PermSet_1:
-    preset: Standard
+    preset: Standard User
   My_Custom_PermSet_2:
-    preset: Standard
+    preset: Power User
   My_Advanced_Custom_PermSet_3:
     preset: Admin
 rules:
