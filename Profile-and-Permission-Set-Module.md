@@ -1,4 +1,8 @@
-This module defines Profile and Permission Set policies and depends on User Permission and Custom Permission classifications to audit the actual permissions that are granted with existing profiles and permission sets.
+Assign your permission sets and profiles to a preset. Then run the audit to see if all profiles and permission sets are compliant with the preset. You can customize the "risk classification" of every permission for full flexibility.
+
+A simple example: CustomizeApplication could be considered a Critical permission, which is only allowed with the Developer preset (this is fixed). Based on your requirements, you can configure that no profile has a preset higher than Admin (not allowing permissions that are classified as critical).
+
+If you run the audit, and a profile has CustomizeApplication, the audit reports an violation.
 
 ## Presets
 
