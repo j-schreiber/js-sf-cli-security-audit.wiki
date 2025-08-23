@@ -16,5 +16,5 @@ The `audit run` command takes a directory input and runs all policies in this di
 │   │   ├── permission-sets.yml
 │   │   ├── connected-apps.yml
 │   ├── allow-lists                 # exceptions that will mute certain violations
-│   │   ├── users.yaml
+│   │   ├── users.yml
 ```
