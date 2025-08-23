@@ -13,13 +13,15 @@ The tool is designed with configurability, auditability, repeatability and trans
 
 ## Policy Modules
 
-The audit engine is modularized and config-driven. Each module, defines policies that are executed in an audit run. If a policy does not exist or is disabled, it is not executed. Each policy has a predefined set of rules that can be executed.
+The audit engine is modularized and config-driven. Each module defines policies that are executed when an audit is performed. If a policy does not exist or is disabled, it is not executed. Each policy has a predefined set of rules that can be executed.
 
 - [[Profile and Permission Set Module]]
 - [[User Permissions Module]]
 - Connected Apps (and Usage)
 - User Logins
 - Global Object Sharing Settings
+
+See [[Policy Files and Directories]] for an in-depth explanation of folder structure.
 
 ## Allow-Listing
 
