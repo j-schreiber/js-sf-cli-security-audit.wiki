@@ -1,5 +1,10 @@
 Welcome to the Wiki of the `security-audit` SF CLI plugin.
 
+> [!note]
+> This project is under active development. I follow a "design first & build in public" approach, which means I encourage the community
+> to first discuss my design proposals before I start implementing them. As a result, you may find feature mentions in this documentation 
+> which are not implemented yet.
+
 If you want to get started quickly, see our [[Quickstart Guide]].
 
 Visit [[Core Concepts]] to learn more about design principles and concepts.
