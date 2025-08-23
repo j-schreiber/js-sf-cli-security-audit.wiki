@@ -1,0 +1,1 @@
+In the spirit of "Security through transparency", the source code for this project will be open source. It is published as a standalone plugin you install in your SF CLI. There will be a "Community Edition" that is OS and free to use, and an Enterprise License that is mainly focused on support.
