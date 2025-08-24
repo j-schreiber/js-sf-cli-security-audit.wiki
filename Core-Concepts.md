@@ -1,14 +1,20 @@
-This page describes the core concepts and design decisions of the audit tool. The tool is a plugin for the standard SF CLI that does comprehensive (and configurable) security audit for an org. It is designed specifically for enterprises that need automated and reliable governance at scale. Think about 10s or 100s of Salesforce Orgs where you constantly need to ensure, that custom defined security settings, permissions and sharing settings are correctly configured.
+This page describes the core concepts and design decisions of the audit tool. The tool is a plugin for the standard SF CLI that does comprehensive (and configurable) security audit for an org.
+
+## Who is this for?
+
+It is designed specifically for enterprises that need **automated** and **reliable** governance at scale. Think about 10s or 100s of Salesforce Orgs where you constantly need to ensure, that an identical set of custom defined security settings, permissions and sharing settings are correctly configured.
+
+It is not about "understanding which user has what permissions". It is about "ensuring, that a defined set of 30 well understood critical permissions is only assigned to admins".
 
 ## Design Principles
 
-The tool is designed with **configurability**, **auditability**, **repeatability** and **transparency** in mind. It is not about "understanding which user has what permissions". Instead, it is about "ensuring, that a defined set of 30 critical permissions is only assigned to 2 admins".
+The tool is designed with **configurability**, **auditability**, **repeatability** and **transparency** in mind.
 
-1. Policies and classifications are [managed as source files](Policies-as-Source) (think of a git repo that stores your audit policies).
-2. The audit is configured by modifying policy and classification files.
-3. Run with the Salesforce CLI: A simple command interface (with all complexity in policy configs) to automate your audits.
-4. Automate your audits and create standardized reports for your (C)ISO-Office.
-5. Use allow-list to explicitly document acceptable policy exceptions.
+1. Policies and classifications are [managed as source files](Policies-as-Source).
+2. Highly configurable through modifying the underlying policies and classifications.
+3. Automation first: A simple command interface (with all complexity in policy configs) to run your audits.
+4. [Create standardized reports](Report-Formatting) for your (C)ISO-Office.
+5. Explicit documentation of acceptable policy exceptions through "allow listing".
 6. Extendability by design: Decide which existing rules to run or implement your own rules and include them in the audit.
 
 ## Policy Modules
@@ -17,9 +23,9 @@ The audit engine is modularized and config-driven. Each module defines policies 
 
 - [[Profile and Permission Set Module]]
 - [[User Permissions Module]]
-- Connected Apps (and Usage)
+- [[Connected Apps Module]]
 - User Logins
-- Global Object Sharing Settings
+- [[Global Object Sharing Module]]
 
 See [[Policy Files and Directories]] for an in-depth explanation of folder structure.
 
