@@ -1,10 +1,10 @@
-This wiki describes core concepts of the audit tool. It is a CLI Plugin that does comprehensive (and configurable) security audit for an org, designed specifically for enterprises that need reproducible and automated compliance checks (due to general requirements or for certifications such as ISO 27001,NIS-2)
+This page describes the core concepts and design decisions of the audit tool. The tool is a plugin for the standard SF CLI that does comprehensive (and configurable) security audit for an org. It is designed specifically for enterprises that need automated and reliable governance at scale. Think about 10s or 100s of Salesforce Orgs where you constantly need to ensure, that custom defined security settings, permissions and sharing settings are correctly configured.
 
 ## Design Principles
 
-The tool is designed with configurability, auditability, repeatability and transparency in mind. It is not about "understanding which user has what permissions". Instead, it is about "ensuring, that a defined set of 30 critical permissions is only assigned to 2 admins".
+The tool is designed with **configurability**, **auditability**, **repeatability** and **transparency** in mind. It is not about "understanding which user has what permissions". Instead, it is about "ensuring, that a defined set of 30 critical permissions is only assigned to 2 admins".
 
-1. Policies and classifications are managed as source files (think of a git repo that stores your audit policies).
+1. Policies and classifications are [managed as source files](Policies-as-Source.md) (think of a git repo that stores your audit policies).
 2. The audit is configured by modifying policy and classification files.
 3. Run with the Salesforce CLI: A simple command interface (with all complexity in policy configs) to automate your audits.
 4. Automate your audits and create standardized reports for your (C)ISO-Office.
