@@ -31,7 +31,7 @@ See [[Policy Files and Directories]] for an in-depth explanation of folder struc
 
 ## Allow-Listing
 
-The fundamental assumption is, that there are acceptable violations - as long as they are documented and explained. The idea is not not apply the loosest policies possible to not have violations. Instead, you configure reasonable policies and then proceed to explain in your allow-list, why your CTO requires Developer Permissions ;).
+The fundamental assumption is, that there are acceptable violations - as long as they are documented and explained. The idea is not to apply the loosest policies possible to not have violations. Instead, you define reasonable policies and then proceed to explain in your allow-list, why your CTO requires Developer Permissions ;).
 
 Read more in [[Allow-Listing Violations]].
 
