@@ -37,7 +37,7 @@ Read more in [[Allow-Listing Violations]].
 
 ## Automation First
 
-We try to encapsulate all complexity in the respective policy configurations (which are tracked in source code). As a byproduct, the command signatures are very simple and have very little room for customization. The plugin implements three commands
+We try to encapsulate all complexity in the respective policy configurations (which are tracked in source code). As a byproduct, the command signatures are very simple and have only few parameters. You don't customize the behavior with different command parameters. Instead, you change the driving config. The plugin implements three commands:
 
 - [[Run Audit]]: Use existing policy files to run an audit on a target org and produce a report.
 - [[Initialise New Audit]]: Initialise fresh policy files with sane defaults from a target org.
