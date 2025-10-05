@@ -2,9 +2,9 @@ This page describes the core concepts and design decisions of the audit tool. Th
 
 ## Who is this for?
 
-It is designed specifically for enterprises that need **automated** and **reliable** governance at scale. Think about 10s or 100s of Salesforce Orgs where you constantly need to ensure, that an identical set of custom defined security settings, permissions and sharing settings are correctly configured.
+It is designed specifically for enterprises that need **automated** and **reliable** governance at scale. Think about 10s or 100s of Salesforce Orgs where you consistently need to monitor and enforce a set of custom defined security settings, permissions and sharing settings. Of course, this works equally well for a single org.
 
-It is not about "understanding which user has what permissions". It is about "ensuring, that a defined set of 30 well understood critical permissions is only assigned to admins".
+It is not about "understanding and exploring which user has what permissions". It is about "ensuring, that a defined set of 30 well understood critical permissions is only assigned to admins".
 
 ## Design Principles
 
