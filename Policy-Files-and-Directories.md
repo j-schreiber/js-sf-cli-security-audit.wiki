@@ -19,8 +19,6 @@ The `audit run` command takes a directory input and runs all policies in this di
 │   │   ├── users.yml
 ```
 
-## Folder Structure
-
 The top level folder (`my-org-config` in the example above) is the root directory of the entire configuration. Think about one folder per Org Hierarchy (Prod with all relevant sandboxes).
 
 ### Classification
