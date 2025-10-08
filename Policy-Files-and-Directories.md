@@ -18,3 +18,15 @@ The `audit run` command takes a directory input and runs all policies in this di
 │   ├── allow-lists                 # exceptions that will mute certain violations
 │   │   ├── users.yml
 ```
+
+## Folder Structure
+
+The top level folder (`my-org-config` in the example above) is the root directory of the entire configuration. Think about one folder per Org Hierarchy (Prod with all relevant sandboxes).
+
+### Classification
+
+This folder contains helper files that that categorize certain low-level elements. These categorizations are fundamental to policies, but are not "executed" themselves.
+
+### Policies
+
+This folder contains the policies that are executed. Each file represents one module and can be enabled or disabled (by setting the flag or deleting the policy file).
