@@ -5,6 +5,8 @@ The fundamental idea is, that everything that defines the audit, should be track
 - Delegated policy management and audit runs
 - Self-service capabilities
 
+See [[Policy Files and Directories]] for an overview how files are organized.
+
 ## Native audit trail of all changes
 
 A native functionality of git is a full audit trail of all file changes. Depending on your repository hoster, you can also restrict who has write access to the repository and how changes can be made. 
