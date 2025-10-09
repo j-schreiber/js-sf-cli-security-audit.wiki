@@ -6,7 +6,7 @@ A minimal single permission entry looks like this:
 
 ```yaml
 UserPermissionName:
-  classification: Critical | High | Medium | Low
+  classification: Blocked | Critical | High | Medium | Low
 ```
 
 Customize the `classification` as you see fit to change, how a permission is treated. You can optionally add `label` and `reason`, for more transparency.
