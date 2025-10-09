@@ -14,7 +14,7 @@ Customize the `classification` as you see fit to change, how a permission is tre
 ```yaml
 UserPermissionName:
   label: User Permission Label
-  classification: Critical | High | Medium | Low
+  classification: Blocked | Critical | High | Medium | Low
   reason: An optional explanation why this permission is classified this way
 ```
 
@@ -24,6 +24,7 @@ The following classifications are available for use. Their description is more o
 
 | Level        | Description                                                               |
 | ------------ | ------------------------------------------------------------------------- |
+| **Blocked**  | Irrespective of what the permission allows. Forbids usage for anyone.     |
 | **Critical** | Allow to inspect and modify customizings (deploy, install, etc)           |
 | **High**     | Admin privileges: Manage users, roles, assign permissions, bypass sharing |
 | **Medium**   | Power users. Still privileged, but within business boundaries             |
@@ -31,6 +32,8 @@ The following classifications are available for use. Their description is more o
 | **Unknown**  | Not categorized. Will be ignored for analysis                             |
 
 The presets you will later assign to permission sets and profiles define the set of allowed permissions in the profile / perm set (e.g. "Admin" only allows High, Medium and Low permissions). By changing the classification of a permission, you can modify if this permission is allowed or permitted in a certain profile / permset.
+
+**Blocked** permissions are forbidden in all presets. Every profile or permission set that grants a blocked permission will create a violation.
 
 ## Example Configuration
 
