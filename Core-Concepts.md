@@ -29,6 +29,8 @@ The audit engine is modularized and config-driven. Each module defines policies 
 
 See [[Policy Files and Directories]] for an in-depth explanation of folder structure.
 
+See [[Rules Overview]] to learn more about the rules in each policy.
+
 ## Allow-Listing
 
 The fundamental assumption is, that there are acceptable violations - as long as they are documented and explained. The idea is not to apply the loosest policies possible to not have violations. Instead, you define reasonable policies and then proceed to explain in your allow-list, why your CTO requires Developer Permissions ;).
