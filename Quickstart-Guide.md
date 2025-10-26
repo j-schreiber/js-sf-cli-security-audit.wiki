@@ -1,4 +1,4 @@
-Follow these steps for a quick setup with default options. You will get a feeling of how the `org init` and `org run` commands behave and how the config files look like. Make sure to read more about the [[Core Concepts]] to get a true understanding.
+Follow these steps for a quick setup with default options. You will get a feeling how the `org init` and `org run` commands behave and how to customize your audit config. Make sure to read more about the [[Core Concepts]] to get a deeper understanding.
 
 > No commands ever modify your org. The auditor only retrieves metadata and executes queries. All processing is done locally.
 
