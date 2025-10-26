@@ -6,7 +6,7 @@ The `audit run` command takes a directory input and runs all policies in this di
 
 ```bash
 ├── my-org-config                   # root directory for your audit run
-│   ├── classification              # core configs that are required by your policies
+│   ├── classificationy             # core configs that are required by your policies
 │   │   ├── userPermissions.yml
 │   │   ├── customPermissions.yml
 │   │   ├── sandboxes.yml
