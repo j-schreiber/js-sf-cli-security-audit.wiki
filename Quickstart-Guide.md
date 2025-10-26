@@ -48,11 +48,11 @@ profiles:
     preset: Power User
 ```
 
-If your org has custom permissions, head to the `customPermissions.yml` and classify those as well. Read [https://github.com/j-schreiber/js-sf-cli-security-audit/wiki/Permissions-Classification] about available risk levels.
+If your org has custom permissions, head to the `customPermissions.yml` and classify those as well. Read [[Permissions Classification]] about available risk levels.
 
 ## Execute the Audit Run
 
-:rocket: Now its time to audit your org. Use the config that you just created.
+:rocket: Now its time to audit your org. We'll use the config that you just created.
 
 ```bash
 sf org audit run -o My_Prod_Alias -d prod
@@ -60,4 +60,4 @@ sf org audit run -o My_Prod_Alias -d prod
 
 ⏲️ Based on the number of policies that are executed, entities in each policy, and some other factory we don't control, this can take between up to 5 minutes (but usually finishes in less than 10 seconds).
 
-To understand the results and understand your next actions (based on all violations), head over to: [[Rules Overview]].
+To understand the results and understand your next actions (based on all violations), head over to [[Rules Overview]].
