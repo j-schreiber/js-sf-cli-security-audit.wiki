@@ -37,7 +37,7 @@ You should see a result similar to this.
 
 ## Classify Policy Entities
 
-Before you can run the audit, classify at least one permission set and profile from the created policy (otherwise, the policies are effectively ignored). You can read more about the available presets [here](https://github.com/j-schreiber/js-sf-cli-security-audit/wiki/Profile-and-Permission-Set-Module)
+Before you can run the audit, classify at least one permission set and profile from the created policy (otherwise, all entities in these policies are skipped). You can read more about the available presets [here](https://github.com/j-schreiber/js-sf-cli-security-audit/wiki/Profile-and-Permission-Set-Module).
 
 ```yaml
 profiles:
@@ -59,6 +59,6 @@ If your org has custom permissions, head to the `customPermissions.yml` and clas
 sf org audit run -o My_Prod_Alias -d prod
 ```
 
-⏲️ Based on the number of policies that are executed, entities in each policy, and some other factory we don't control, this can take between up to 5 minutes (but usually finishes in less than 10 seconds).
+⏲️ Based on the number of policies that are executed, entities in each policy, and some other factory we don't control, this can take up to 5 minutes (but usually finishes in less than 10 seconds).
 
 To understand the results and understand your next actions (based on all violations), head over to [[Rules Overview]].
