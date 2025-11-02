@@ -35,6 +35,30 @@ The presets you will later assign to permission sets and profiles define the set
 
 **Blocked** permissions are forbidden in all presets. Every profile or permission set that grants a blocked permission will create a violation.
 
+## Classification Presets
+
+We support a simple preset logic to initialize a new audit with default classifications. Based on the selected preset, all available user permissions on your org are initialized with a default risk level. The risk level determines, if the permission is allowed in a certain profile preset.
+
+To understand the defaults of available presets, initialize a new audit and check the created classifications.
+
+```bash
+sf org audit init -o My_Prod -d test_dir -p strict|loose
+```
+
+### Strict
+
+This preset sets the risk level for most "developer" permissions to "Critical", making them not available for regular admins. A profile or permission set must be defined as "Developer" to be allowed to contain these permissions. Additionally, most typical "Power User" permissions are classified as "High", which allows them only for Admins.
+
+It is suited for tightly managed (typically regulated) environments, where you don't want to have admins working on production left and right. These organizations typically have a professional deployment process in place.
+
+Permissions not explicitly set in the preset are classified as "Unknown" and have to be reviewed manually.
+
+### Loose
+
+This preset is the best choice for the typical small organization that allows Admins to customize the application directly on Prod (usually without a professional deployment process).
+
+Permissions not explicitly set in the preset are classified as "Low" and therefore available for "Standard User" and up.
+
 ## Example Configuration
 
 Here is an excerpt of an example `userPermissions.yml` with default classifcations and reasons.
