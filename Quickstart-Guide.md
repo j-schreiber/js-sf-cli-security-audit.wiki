@@ -59,6 +59,6 @@ If your org has custom permissions, head to the `customPermissions.yml` and clas
 sf org audit run -o My_Prod_Alias -d prod
 ```
 
-🕥 Based on the number of policies that are executed, entities in each policy, and some other factory we don't control, this can take up to 5 minutes (but usually finishes in less than 10 seconds).
+🕥 Based on the number of policies that are executed, entities in each policy, and some other factors we don't control, this can take up to 5 minutes (but usually finishes in less than 10 seconds).
 
 To understand the results and understand your next actions (based on all violations), head over to [[Rules Overview]].
