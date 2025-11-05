@@ -24,7 +24,7 @@ The audit engine is modularized and config-driven. Each module defines policies 
 - [[Profile and Permission Set Module]]
 - [[User Permissions Module]]
 - [[Connected Apps Module]]
-- User Logins
+- [[Users and Logins Module]]
 - [[Global Object Sharing Module]]
 
 See [[Policy Files and Directories]] for an in-depth explanation of folder structure.
