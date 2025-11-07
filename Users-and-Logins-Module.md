@@ -1,6 +1,6 @@
 This module audits the permissions and login history of users on your org. See [Rules Overview](Rules-Overview#users) to learn more about the available rules in this module and how to configure them.
 
-> This module works slightly different than Profiles and Permission Sets. If a user is not classified in the config, it is still resolved and evaulated with the policy-level default role. This allows to keep the config tidy for large orgs with multiple users and only focus on those of interest (Developers, Admins, etc).
+> This module works slightly different than Profiles and Permission Sets. If a user is not classified in the config, it is still resolved and evaulated with the policy-level default role. This allows to keep the config tidy for large orgs while only focussuing on those of interest (Developers, Admins, etc).
 
 ## Basic Config
 
