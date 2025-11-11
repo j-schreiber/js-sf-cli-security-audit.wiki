@@ -26,9 +26,13 @@ users:
     role: Admin
 ```
 
+When this policy is executed, it always resolves and analyses all users on the target org. Users that are not explicitly mapped in the config are analysed with the default role that is configured in `defaultRoleForMissingUsers`.
+
 ## User Roles
 
-To classify users, you use the same values from [Profile / Permission Set presets](Profile-and-Permission-Set-Module#presets). The role of a user determines the allowed permissions. Permissions are evaluated indirectly through the user's profile and assigned permission sets.
+To classify users, you use the same enums that are also used to classify [Profile / Permission Set presets](Profile-and-Permission-Set-Module#presets). The role of a user determines the allowed permissions. Permissions are evaluated indirectly through the user's profile and assigned permission sets.
+
+> User Roles are needed for the `UserPermissionsDeepScan` rule (not yet implemented).
 
 ## Rules
 
