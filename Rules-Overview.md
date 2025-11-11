@@ -39,7 +39,38 @@ Works identical to the same rule on Profiles.
 
 ## Users
 
-> coming soon
+Rules in this policy analyse the user object together with a user's login history and their permissions (via assigned permission sets and profiles).
+
+### `NoOtherApexApiLogins`
+
+This rule searches for logins of the type `Other Apex API`, which is an insecure login type. It used to be the go-to way to connected integration users with a username, password and security token. This means, that the integration stores both username and password and most certainly uses an outdated library to connected to Salesforce.
+
+This rule uses **policy-level configuration** to determine how far the login history is analysed.
+
+```yaml
+enabled: true
+options:
+  loginHistoryLastNDays: 30
+```
+
+To fix violations, move to an OAuth-based flow for the integration user.
+
+### `NoInactiveUsers`
+
+This rule checks the login history of a **active** users to determine, if they are actively using Salesforce. It uses **rule-level configuration** to determine, when a User is considered inactive.
+
+```
+rules:
+  NoInactiveUsers:
+    enabled: true
+    options:
+      daysAfterUserIsInactive: 90
+```
+
+There are two types of violations from this rule:
+
+- User has not logged in in the last N days
+- User has never logged in
 
 ## Audit Log
 
