@@ -15,6 +15,10 @@ rules:
     enabled: true
   NoOtherApexApiLogins:
     enabled: true
+  NoInactiveUsers:
+    enabled: true
+    options:
+      daysAfterUserIsInactive: 30
 users:
   user.name@my-domain.de:
     role: Power User
@@ -25,3 +29,7 @@ users:
 ## User Roles
 
 To classify users, you use the same values from [Profile / Permission Set presets](Profile-and-Permission-Set-Module#presets). The role of a user determines the allowed permissions. Permissions are evaluated indirectly through the user's profile and assigned permission sets.
+
+## Rules
+
+All rules are documented in the [Rules Overview](Rules-Overview#users)
