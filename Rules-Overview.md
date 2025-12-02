@@ -2,7 +2,7 @@ This document provides an comprehensive documentation over all rules available t
 
 ## Profiles
 
-### `EnforceUserPermissionClassifications`
+### `EnforcePermissionClassifications`
 
 Enforces compliance with the risk-level that is associated with a user permission that is granted by the profile. If the profile preset does not allow a certain risk-level, the rule is violated. To learn more about valid combinations, read [[Permissions Classification]].
 
@@ -19,17 +19,9 @@ To fix violations, you have two options:
 
 It is up to you to make smart decisions.
 
-### `EnforceCustomPermissionClassifications`
-
-Works similar to `EnforceUserPermissionClassifications`, but enforces compliance for custom permissions.
-
 ## Permission Sets
 
-### `EnforceUserPermissionClassifications`
-
-Works identical to the same rule on Profiles.
-
-### `EnforceCustomPermissionClassifications`
+### `EnforcePermissionClassifications`
 
 Works identical to the same rule on Profiles.
 
