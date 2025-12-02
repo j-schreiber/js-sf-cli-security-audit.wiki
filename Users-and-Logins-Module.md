@@ -10,15 +10,18 @@ When a new users policy is initialised, it looks like this. We always export all
 enabled: true
 options:
   defaultRoleForMissingUsers: Standard User
+  analyseLastNDaysOfLoginHistory: 30
 rules:
-  EnforceClassificationPresetsDeepScan:
-    enabled: true
   NoOtherApexApiLogins:
     enabled: true
   NoInactiveUsers:
     enabled: true
     options:
       daysAfterUserIsInactive: 30
+  EnforcePermissionClassifications:
+    enabled: true
+  EnforcePermissionPresets:
+    enabled: true
 users:
   user.name@my-domain.de:
     role: Power User
