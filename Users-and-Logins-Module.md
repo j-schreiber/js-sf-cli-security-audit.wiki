@@ -30,9 +30,17 @@ When this policy is executed, it always resolves and analyses all users on the t
 
 ## User Roles
 
-To classify users, you use the same enums that are also used to classify [Profile / Permission Set presets](Profile-and-Permission-Set-Module#presets). The role of a user determines the allowed permissions. Permissions are evaluated indirectly through the user's profile and assigned permission sets.
+To classify users, you use the same enums that are also used to classify [Profile / Permission Set presets](Profile-and-Permission-Set-Module#presets). The role of a user determines the allowed permissions. Similar to the audit for profiles and permission sets, this module analyses the profile and the assigned permission sets of an user. 
 
-> User Roles are needed for the `UserPermissionsDeepScan` rule (not yet implemented).
+The policy includes two rules that make use of users roles.
+
+### `EnforcePermissionPresets`
+
+The engine compares the user role with the permission entity's preset, that is configured in the respective policy config file (`permissionSets.yaml` and `profiles.yaml`). Read more in [[Profile and Permission Set Module]] docs to learn about the risk level classifications.
+
+### `EnforcePermissionClassifications`
+
+This rule performs an actual deep scan of all permissions (standard and custom) that come with a profile or permission set. It executes the same logic from the same rule on profiles and permission sets ([EnforcePermissionClassifications](Rules-Overview#enforcepermissionclassifications)): It checks, that a user does not have a permission that is "higher" than their role allows.
 
 ## Rules
 
