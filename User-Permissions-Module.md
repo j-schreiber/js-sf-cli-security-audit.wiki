@@ -1,3 +1,0 @@
-Similar to the audit for profiles and permission sets, this module compares the profile and the assigned permission sets of an user. Each user that is more privileged than the standard user, must have a priviledge level configured. Then, the audit compares if the user has a profile or permission set assigned, that is higher than their priviledge.
-
-Because permissions are already audited (and reported) on profile or permission set level, this module only checks against the configured preset of the perm set. It uses the preset that is configured in the [[Profile and Permission Set Module]]
