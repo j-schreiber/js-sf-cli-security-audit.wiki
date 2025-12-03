@@ -7,7 +7,9 @@ Welcome to the Wiki of the `security-audit` SF CLI plugin.
 
 If you want to get started quickly, see our [[Quickstart Guide]].
 
-Visit [[Core Concepts]] to learn more about design principles and concepts.
+See [[Executive Summary]] to understand what problem this tool solves and why you need it.
+
+[[Core Concepts]] explain the design principles and underlying concepts (how it works).
 
 See [[Collaboration]] if you are interested in contributing.
 
