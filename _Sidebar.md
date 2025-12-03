@@ -12,7 +12,12 @@
   - [[EnforcePermissionsClassification]]
 - [[Users and Logins Module]]
   - [[EnforcePermissionsClassification]]
+  - [[EnforcePermissionPresets]]
   - [[NoOtherApexApiLogins]]
+  - [[NoInactiveUsers]]
+- [[Connected Apps Module]]
+  - [[AllUsedAppsUnderManagement]]
+  - [[NoUserCanSelfAuthorize]]
 
 ## Result and Output
 
