@@ -9,7 +9,10 @@
 ## Modules Overview
 
 - [[Profile and Permission Set Module]]
+  - [[EnforcePermissionsClassification]]
 - [[Users and Logins Module]]
+  - [[EnforcePermissionsClassification]]
+  - [[NoOtherApexApiLogins]]
 
 ## Result and Output
 
