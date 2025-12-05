@@ -5,21 +5,21 @@ It is written for business-oriented roles who want to understand WHAT problems t
 
 # The Main Challenges of Securing Your Org
 
-Most companies need to solve three main challenges, when it comes to securing a Salesforce Org.
+Most companies need to solve three main challenges, when it comes to securing Salesforce Orgs.
 
-- Understand the status quo: If an org is configured correctly and follows certain policies (best practices or custom)
-- Educate and enable their team how to fix configuration, so the org complies with the enforced policies. 
-- Automate monitoring and compliance reporting, so it requires zero manual effort and ensures consistency. 
+- **Understand the status quo**: If an org is configured correctly and follows certain policies (best practices or custom)
+- **Educate and enable their team** how to fix configuration, so the org complies with the enforced policies. 
+- **Automate monitoring and compliance reporting**, so it requires zero manual effort and ensures consistency. 
 
 Most enterprises need to go deeper, though: The policies that are enforced need to be highly customizable and fit to the companies actual needs. Some may even want to implement their own rules. Audits need to be accessible and transparent. Changes to policies need to be documented, approved and distributed.
 
-The security auditor addresses all these challenges in the only way that makes sense: It is a plugin for the „sf“ CLI. This means it runs locally on your machine. An audit is powered by an „executable config“, that is read from local files (more on that later). This enables you to use common development practices and workflows to customize your policies, track changes, distribute them, and automate everything. 
+The security auditor addresses all these challenges in a novel way: It is a plugin for the „sf“ CLI. This means it runs locally on your machine. An audit is powered by an „executable config“, which is read from local files (more on that later). This enables you to use common development practices and workflows to customize your policies, track changes, distribute them, and automate everything.
 
-No new tooling or infrastructure needed. Just the one that you already own and that your developers use on a daily basis. 
+No new tooling or infrastructure needed. Just the one that your company already owns and that your developers use on a daily basis. 
 
 # Who is this for?
 
-This tool is written for expert users who want to get their hands dirty. Setup should be done by (or assisted by) someone who understands development best practices and the org that is audited (You need a Terminal, a code editors like VS Code, version control like git, the Salesforce CLI bundle „sf“). To configure the policies, both an understanding of the org and a deep understanding of the built-in rules is required.
+This tool is written for expert users who want to get their hands dirty. Setup should be done by (or assisted by) someone who understands development best practices and the org that is audited (You need a terminal, a code editors like VS Code, version control like git, the Salesforce CLI bundle „sf“). To configure the policies, both an understanding of the org and a deep understanding of the built-in rules is required.
 
 After initial setup is completed (and optimally the audit is automated) only very little maintenance is required (such as when new permission sets need to be classified). Auditing an org can be as simple as copy/pasting a command in the terminal or opening a „pull request“ in GitHub.
 
