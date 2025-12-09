@@ -42,8 +42,6 @@ This is a fancy term for saying that all configuration that drives the audit (pe
 
 This makes an audit config portable by design: You initialize an audit with the configuration that fits your needs, push it to your code hoster of choice, and share the git repository URL.
 
-<img width="857" height="541" alt="Security Auditor Config Architecture excalidraw" src="https://github.com/user-attachments/assets/da2b6a9b-d712-4320-80d6-a80500af1a94" />
-
 ## Automation and Compliance First
 
 The same design inherently enables composable automation, at zero extra cost. What does that mean? Another fancy term for saying you can use simple bash scripting or fully-fledged CI pipelines to schedule automated audits and distribute reports to specific audiences.
@@ -54,7 +52,9 @@ If you need help with an enterprise rollout or integration in your CI stack, ple
 
 ## Configurability and Modularity
 
-An audit consists of one or more policies. Each policy consists of a set of rules, sometimes with additional classifications. Even though we initialize an audit with all policies and rules enabled, you can always choose to pick only the ones that are relevant for you.
+An audit consists of one or more policies. Each policy consists of a set of rules, sometimes with additional classifications. Even though we initialize an audit with all policies and rules enabled, you can always choose to pick only the ones that are relevant for you. Here's a simplified view on the components that compose a config.
+
+<img width="857" height="541" alt="Security Auditor Config Architecture excalidraw" src="https://github.com/user-attachments/assets/da2b6a9b-d712-4320-80d6-a80500af1a94" />
 
 As best practices evolve and implementation progresses, we will add more policies and more rules. Not all of them will be relevant for everyone. A small startup probably does not want to enforce IP ranges on all profiles with session restrictions enabled. It is up to you to make an informed decision if a rule or an entire policy is relevant for you.
 
