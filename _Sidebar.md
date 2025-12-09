@@ -19,6 +19,8 @@
 - [[Connected Apps Module]]
   - [[AllUsedAppsUnderManagement]]
   - [[NoUserCanSelfAuthorize]]
+- [[Settings Module]]
+  - [[EnsorceSettings]]
 
 ## Result and Output
 
