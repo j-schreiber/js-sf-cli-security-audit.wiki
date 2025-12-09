@@ -20,7 +20,7 @@
   - [[AllUsedAppsUnderManagement]]
   - [[NoUserCanSelfAuthorize]]
 - [[Settings Module]]
-  - [[EnsorceSettings]]
+  - [[EnforceSettings]]
 
 ## Result and Output
 
