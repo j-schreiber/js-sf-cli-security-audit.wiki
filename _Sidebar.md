@@ -1,5 +1,6 @@
 ## Getting Started
 
+- [[Executive Summary]]
 - [[Quickstart Guide]]
 - [[Core Concepts]]
   - [[Permissions Classification]]
