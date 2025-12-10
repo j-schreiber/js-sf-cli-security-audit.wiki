@@ -2,7 +2,7 @@ This page explains the **Settings Module**, which is designed to audit almost al
 
 ## Example Configuration
 
-The settings policy does not have a fixed set of pre-implemented rules. Instead, it implements a single programmable rule that follows the naming convetion `Enforce<SettingName>Settings`. The rule accepts an arbitrary `options` parameter that directly corresponds to the structure of the actual settings file.
+The settings policy does not have a fixed set of pre-implemented rules. Instead, it implements a single programmable rule that follows the naming convention [`Enforce<SettingName>Settings`](EnforceSettings). The rule accepts an arbitrary `options` parameter that replicates the structure of the actual settings file.
 
 ```yaml
 enabled: true
