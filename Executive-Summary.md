@@ -21,9 +21,9 @@ Most companies need to solve three main challenges, when it comes to securing Sa
 
 Most enterprises need to go deeper, though: The policies that are enforced need to be highly customizable and fit to the companies actual needs. Some may even want to implement their own rules. Audits need to be accessible and transparent. Changes to policies need to be documented, approved and distributed.
 
-The security auditor addresses all these challenges in a novel way: It is a plugin for the „sf“ CLI. This means it runs locally on your machine. An audit is powered by an „executable config“, which is read from local files (more on that later). This enables you to use common development practices and workflows to customize your policies, track changes, distribute them, and automate everything.
+The security auditor addresses all these challenges in a novel way: An audit is powered by an „executable config“, which is read from local files (more on that later). This enables a team to use common development practices and workflows to customize and distribute policies, and automate audits.
 
-No new tooling or infrastructure needed. Just the one that your company already owns and that your developers use on a daily basis. 
+No new tooling or infrastructure needed. Just the one that your company already owns and that they use on a daily basis. 
 
 # Who is this for?
 
@@ -33,19 +33,19 @@ After initial setup is completed (and optimally the audit is automated) only ver
 
 # Solving for The Main Challenges
 
-The security auditor uses a few simple yet very powerful designs to address these challenges. The core ideas are simple: Use existing infrastructure and tooling and integrate with established workflows. Extendability, customizability, and automation first. UI and visualizations second.
+The security auditor uses a few simple yet powerful designs to address these challenges: Use existing infrastructure and tooling and integrate with established workflows. Extendability, customizability, and automation first. UI and visualizations second.
 
 ## Audits From „Executable Config“
 
-One fundamental design of the security auditor that distinguishes it from all other security tools you will find out there is the concept of an „executable audit config“.
+One fundamental design of the security auditor that distinguishes it from all other security tools you will find out there is the concept of an „portable executable audit config“.
 
-This is a fancy term for saying that all configuration that drives the audit (permission classifications, profiles and user categorization, the enabled rules and policies and their run-time options) is stored in human- and machine-readable config files. These files can be version controlled with git and maintained on GitHub.
+This is a fancy term for saying that all configuration (permission classifications, profiles and user categorization, the enabled rules and policies and their run-time options) is stored in human- and machine-readable config files. These files can be put under version control  and maintained on a code hoster (GitHub, GitLab, etc.).
 
-This makes an audit config portable by design: You initialize an audit with the configuration that fits your needs, push it to your code hoster of choice, and share the git repository URL.
+This makes an audit config portable by design: You initialize an audit with the configuration that fits your needs and share the git repository URL.
 
 ## Automation and Compliance First
 
-The same design inherently enables composable automation, at zero extra cost. What does that mean? Another fancy term for saying you can use simple bash scripting or fully-fledged CI pipelines to schedule automated audits and distribute reports to specific audiences.
+The same design enables composable automation. What does that mean? Another fancy term for saying you can use simple bash scripting or fully-fledged CI pipelines to schedule automated audits and send reports to specific audiences.
 
 Additionally, you can use your code hoster‘s access control features to control who can read or modify your policies and execute audits. 
 
