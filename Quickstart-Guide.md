@@ -61,4 +61,6 @@ sf org audit run -o My_Prod_Alias -d prod
 
 🕥 Based on the number of policies that are executed, entities in each policy, and some other factors we don't control, this can take up to 5 minutes (but usually finishes in less than 10 seconds).
 
+<img width="642" height="320" alt="image" src="https://github.com/user-attachments/assets/6cb3aefe-cdce-4e92-babc-d9019b7ed7ff" />
+
 To understand the results and understand your next actions (based on all violations), head over to [[Rules Overview]].
