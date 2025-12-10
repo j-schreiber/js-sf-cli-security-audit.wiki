@@ -1,4 +1,4 @@
-This page explains the **Settings Module**, which is designed to audit almost all Salesforce "no code" settings. This policy is slightly different than the other policies: It has a **single programmable rule**, that can be re-used to audit any Salesforce setting, as long as it follows a certain logic.
+The **Settings Module** is designed to audit almost all Salesforce "no code" settings. This policy is slightly different than the other policies: It has a **single programmable rule**, that can be re-used to audit any Salesforce setting, as long as it follows a certain logic.
 
 ## Example Configuration
 
