@@ -6,7 +6,7 @@ It is written for business-oriented roles who want to understand WHAT problems t
 # What is the Security Auditor?
 
 - The security auditor is a command line-based tool to automate security audits of Salesforce core clouds. A security audit is an evaluation, if your Org follows a given set of _policies_.
-- It solves the gap between Salesforce's "configure everything on prod, no processes needed" philosophy and the security and compliance needs from enterprises: The auditor checks the actual configuration of the org, regardless how it was set or deployed.
+- It solves the gap between Salesforce's "configure everything on prod, no processes needed" philosophy and the compliance needs from enterprises: The auditor checks the actual configuration of the org, regardless of how it was set or deployed.
 - You compose an audit config by selecting and configuring the policies with the rules that should be evaluated. Policies are portable, human-readable text files that tell the engine precisely how to audit your org.
 - The audit results are reported directly to the terminal and written to a JSON file. The JSON can be processed, for example to create a comment on a pull request or send an email.
 - The auditor is open source and builds on existing infrastructure: It is a plugin for the standard CLI (`sf`) and is designed to work with `git`. You can automate audits using tooling you already have, such as GitHub Actions.
