@@ -97,4 +97,4 @@ Make sure to check the [full documentation](Connected-Apps-Module) to learn abou
 
 This module analyses all settings on your org. It is a simple "compare the actual value vs. an expected value", and works with every Salesforce setting.
 
-Read the full documentation of the [[Settings-Module]] to learn more.
+Read the full documentation of the [[Settings Module]] to learn more.
