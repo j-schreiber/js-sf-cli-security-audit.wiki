@@ -87,8 +87,14 @@ Make sure to check the full documentation of [both modules](Profile-and-Permissi
 
 ## Connected Apps
 
-This module analysis the connected apps that are installed on your org, the ones that are owned by your org, and those that are used by your users.
+This module analyses the connected apps that are installed on your org, the ones that are owned by your org, and those that are used by your users.
 
 It contains rules to ensure that all apps are installed, and that all apps are configured to only allow pre-authorized users (as opposed to allow self-authorization). 
 
-Make sure to check the full documentation of the users module to learn about all available rules and how they work.
+Make sure to check the [full documentation](Connected-Apps-Module) to learn about all available rules and how they work.
+
+## Settings
+
+This module analyses all settings on your org. It is a simple "compare the actual value vs. an expected value", and works with every Salesforce setting.
+
+Read the full documentation of the [[Settings-Module]] to learn more.
