@@ -39,7 +39,7 @@ The policy includes two rules that make use of users roles.
 
 ### `EnforcePermissionPresets`
 
-The engine compares the user role with the permission entity's preset, that is configured in the respective policy config file (`permissionSets.yaml` and `profiles.yaml`). Read more in [[Profile and Permission Set Module]] docs to learn about the risk level classifications.
+Compares the user role with the permission entity's privilege level, that is configured in the respective policy config file (`permissionSets.yaml` and `profiles.yaml`). Read more in [[Profile and Permission Set Module]] docs to learn about the risk level classifications.
 
 ### `EnforcePermissionClassifications`
 
