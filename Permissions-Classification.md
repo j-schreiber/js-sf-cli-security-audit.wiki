@@ -1,4 +1,4 @@
-The classification of user permissions and custom permissions is the baseline for the [[Profile and Permission Set Module]] and the [[User Permissions Module]]. It defines the risk-classification of every `userPermission` and `customPermission` in your org. Based on the classification, the other modules evaluate if the permission is allowed in the assigned preset or role.
+The classification of user permissions and custom permissions is the baseline for the [[Profile and Permission Set Module]] and the [[Users and Logins Module]]. It defines the risk-classification of every `userPermission` and `customPermission` in your org. Based on the classification, the other modules evaluate if the permission is allowed in the assigned preset or role.
 
 ## Customizability
 
