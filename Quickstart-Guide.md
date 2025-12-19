@@ -31,7 +31,7 @@ report_*.json
 
 ## Install the Plugin
 
-Open the terminal and install the plugin.
+Open the terminal and install the plugin. Because this is not an official plugin from Salesforce, you have to confirm that you install an unsigned plugin.
 
 ```bash
 sf plugins install @j-schreiber/sf-cli-security-audit
