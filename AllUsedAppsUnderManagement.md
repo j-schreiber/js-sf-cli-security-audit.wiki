@@ -18,7 +18,7 @@ The default policies for external apps that are integrating with Salesforce are 
 
 The rule exports all `OAuthToken` that users granted and compares the name of the app with the list of installed Connected Apps on the org. If the app is not installed, a violation is created.
 
-## Remedy
+## Remediation
 
 For any violation, review the following options you have to resolve them:
 
