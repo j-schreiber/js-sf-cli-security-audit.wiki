@@ -23,7 +23,15 @@ Optionally, initialise a `.gitignore`
 report_*.json
 ```
 
+Then, open the directory with the code editor of your choice
+
+```bash
+code .
+```
+
 ## Install the Plugin
+
+Open the terminal and install the plugin.
 
 ```bash
 sf plugins install @j-schreiber/sf-cli-security-audit
