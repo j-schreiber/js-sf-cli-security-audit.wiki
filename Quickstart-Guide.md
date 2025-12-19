@@ -13,6 +13,12 @@ cd ~/Documents/jsc-security-audit
 git init
 ```
 
+Then, open the directory with the code editor of your choice
+
+```bash
+code .
+```
+
 Optionally, initialise a `.gitignore`
 
 ```txt
@@ -21,12 +27,6 @@ Optionally, initialise a `.gitignore`
 
 # reports
 report_*.json
-```
-
-Then, open the directory with the code editor of your choice
-
-```bash
-code .
 ```
 
 ## Install the Plugin
