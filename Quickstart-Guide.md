@@ -23,6 +23,12 @@ Optionally, initialise a `.gitignore`
 report_*.json
 ```
 
+## Install the Plugin
+
+```bash
+sf plugins install @j-schreiber/sf-cli-security-audit
+```
+
 ## Init a fresh Audit Run
 
 This command will query your org and initialise policies and classifications at the target location. It queries your org for available profiles and permission sets and analyses the settings to initialise each config.
