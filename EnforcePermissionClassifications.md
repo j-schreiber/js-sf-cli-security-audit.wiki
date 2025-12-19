@@ -17,6 +17,10 @@ rules:
 >
 > For first-time audits, it is recommended to only enable [[EnforcePermissionPresets]] for users.
 
+## Rationale
+
+Your org has more than 400 standard permissions (depending on your license and add-ons). Up to 50 of them (depending on who you ask) grant access to highly sensitive functionality and should only be granted to a few users. Without a structured classification of the permissions and all users, it is impossible to keep track who has what permission.
+
 ## Algorithm
 
 The rule processes two input streams to audit the entities of its policy:
