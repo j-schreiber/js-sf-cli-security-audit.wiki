@@ -1,4 +1,4 @@
-This polymorphic rule is available for [Profiles, Permission Sets](Profile-and-Permission-Set-Module), and [Users](Users-and-Logins-Module) policies. The behavior is slightly different, but the underlying logic is identical: It ensures that a given _entity_ (profile, permset or user) does not have a permission that they _should_ not have.
+Ensures that a given _entity_ (profile, permset or user) does not have a permission that they _should_ not have. This polymorphic rule is available for [Profiles, Permission Sets](Profile-and-Permission-Set-Module), and [Users](Users-and-Logins-Module) policies.
 
 ## Config
 
@@ -19,7 +19,7 @@ rules:
 
 ## Rationale
 
-Your org has more than 400 standard permissions (depending on your license and add-ons). Up to 50 of them (depending on who you ask) grant access to highly sensitive functionality and should only be granted to a few users. Without a structured classification of the permissions and all users, it is impossible to keep track who has what permission.
+Most orgs have more than 500 standard permissions (depending on the license and add-ons). Up to 50 of them (depending on who you ask) grant access to highly sensitive functionality and should only be granted to a few users. Without a structured classification of the permissions and all users, it is impossible to keep track who has what permission.
 
 ## Algorithm
 
