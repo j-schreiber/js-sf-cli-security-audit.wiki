@@ -1,1 +1,1 @@
-The wiki moved to: securityauditengine.org/docs
+The wiki moved to: [securityauditengine.org](securityauditengine.org/doc)
