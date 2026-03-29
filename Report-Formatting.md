@@ -1,1 +1,0 @@
-The audit library creates [simple JSON output](Audit-Results-Schema) that can be dumped into file storage or piped through a formatter to create human-readable reports.
